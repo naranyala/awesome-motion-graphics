@@ -787,6 +787,7 @@ Use these for pre-visualization, style exploration, and cleanup acceleration —
 - [Mr. Tomato](https://mr-tomato.com/) — curated broadcast design reference.
 - [Logo Lounger](https://www.logolounge.com/), [Brand New](https://www.underconsideration.com/brandnew/), [BP&O](https://bpo.co.uk/) — brand identity case studies that often include motion systems.
 - Broadcast design: [LowerThirds.com](https://lowerthird.com/), [Motion Graphic Design on Behance — Broadcast](https://www.behance.net/search/projects=broadcast%20graphics), [Cable/Network package breakdowns].
+- [Design Details](https://designdetails.io/) – real website designs with motion recordings, useful as a reference for web and UI motion. Free to browse.
 
 **Showreel practice**
 - Keep showreels under 60 seconds, cut to the beat, lead with your strongest 3 seconds, and never show unfinished work.
