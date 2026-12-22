@@ -339,6 +339,7 @@ A caveat worth internalizing: **check the license before shipping**. MIT/BSD/Apa
 ### Generative Art, Shaders, and Audio Tools
 
 - [processing/p5.js](https://github.com/processing/p5.js) — the friendly entry point for generative motion and data-driven animation.
+- [anriku-ventures/webgpu-storm-clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) - Motion designers can pause a lightning strike and read the WGSL that draws each fork in this MIT-licensed WebGPU demo.
 - [d3/d3](https://github.com/d3/d3) — data-driven visuals with transitions built in.
 - [gka/chroma.js](https://github.com/gka/chroma.js) — color manipulation: scales, gradients, contrast, palettes.
 - [Tonejs/Tone.js](https://github.com/Tonejs/Tone.js) — a full Web Audio framework: scheduling, synthesis, and the transport you need for audio-driven animation.
